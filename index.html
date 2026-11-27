@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Pacificana, California</title>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="head">
+  <a class="mark" href="#top"><img src="logo.png" alt="" width="44" height="44"><span>Pacificana</span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#companies">Companies</a>
+    <a href="#join">How to join</a>
+    <a href="#rules">Rules</a>
+    <a href="#news">News</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#team" id="nav-team" hidden>Team</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Welcome to <span>Pacificana</span>, California.</h1>
+        <p class="lede" id="tagline"></p>
+        <div class="cta">
+          <a class="btn" id="discord-join" href="#" target="_blank" rel="noopener">Join the Discord</a>
+          <a class="btn btn-line" href="#companies">Browse companies</a>
+        </div>
+        <p class="small" id="discord-counts"></p>
+      </div>
+
+      <div class="sign" role="group" aria-label="Server address">
+        <div class="sign-in">
+          <p class="sign-top"><span id="sign-version"></span><span class="status unknown" id="status"><i></i><span id="status-text">Checking server</span></span></p>
+          <p class="sign-label">Server address</p>
+          <p class="sign-addr" id="sign-address"></p>
+          <button type="button" class="btn btn-sun" data-copy>Copy address</button>
+          <ul class="exits" id="exits" aria-label="Companies in Pacificana"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="about">
+    <div class="wrap">
+      <h2>About Pacificana</h2>
+      <div class="about-grid">
+        <div class="prose" id="about-text"></div>
+        <dl class="facts" id="facts"></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="companies">
+    <div class="wrap">
+      <h2>Companies</h2>
+      <p class="intro">Everything in Pacificana is run by players. Find a company to ride, shop with or join.</p>
+      <ol class="co" id="co-list"></ol>
+    </div>
+  </section>
+
+  <section class="band" id="join">
+    <div class="wrap">
+      <h2>How to join</h2>
+      <ol class="steps" id="join-steps"></ol>
+    </div>
+  </section>
+
+  <section class="band" id="rules">
+    <div class="wrap">
+      <h2>Rules</h2>
+      <ul class="rules" id="rules-list"></ul>
+    </div>
+  </section>
+
+  <section class="band" id="news">
+    <div class="wrap">
+      <h2>News</h2>
+      <ol class="news" id="news-list"></ol>
+    </div>
+  </section>
+
+  <section class="band" id="gallery">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <div class="gallery" id="gallery-list"></div>
+    </div>
+  </section>
+
+  <section class="band" id="team" hidden>
+    <div class="wrap">
+      <h2>Team</h2>
+      <ul class="team" id="team-list"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="logo.png" alt="Pacificana, California logo" width="64" height="64">
+    <p>Pacificana is a fictional city in Minecraft. It is not affiliated with Mojang, Microsoft or the State of California.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+
+</body></html>
